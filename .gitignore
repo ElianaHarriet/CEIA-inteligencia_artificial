@@ -248,3 +248,6 @@ outputs/
 *.tmp
 *.temp
 *.cache 
+
+# Limpieza
+*.zip
